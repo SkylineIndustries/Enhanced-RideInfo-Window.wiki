@@ -5,3 +5,5 @@ This wiki is a place where you can find more information about this openrct2 plu
 for any questions please use this wiki or contact the owner!
 
 ## MENU
+[FAQ](https://github.com/SkylineIndustries/Enhanced-RideInfo-Window/wiki/FAQ)
+
